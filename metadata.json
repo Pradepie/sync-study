@@ -1,0 +1,6 @@
+{
+  "name": "Sync Study — Audio-visual research",
+  "description": "An audio-visual deepfake research workspace exploring temporal correspondence and constrained DTW alignment between speech and lip movement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
